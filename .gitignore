@@ -2,3 +2,6 @@ public
 resources
 .hugo_build.lock
 testing.md
+
+
+node_modules
